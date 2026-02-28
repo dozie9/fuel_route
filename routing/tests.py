@@ -9,7 +9,7 @@ from routing.utils import (
 from routing.clients import geocode, get_route
 
 
-# ─── Shared fixtures ──────────────────────────────────────────────────────────
+# Shared fixtures
 
 CHICAGO = (41.8781, -87.6298)
 DALLAS  = (32.7767, -96.7970)
@@ -81,7 +81,7 @@ def seed_on_route_stations():
         )
 
 
-# ─── Model tests ──────────────────────────────────────────────────────────────
+# Model tests
 
 class FuelStationModelTest(TestCase):
 
@@ -105,7 +105,7 @@ class FuelStationModelTest(TestCase):
         self.assertAlmostEqual(s.retail_price, 3.199, places=3)
 
 
-# ─── Haversine tests ──────────────────────────────────────────────────────────
+# Haversine tests
 
 class HaversineTest(TestCase):
 
@@ -125,7 +125,7 @@ class HaversineTest(TestCase):
         self.assertLess(dist, 2600)
 
 
-# ─── Deduplication tests ──────────────────────────────────────────────────────
+# Deduplication tests
 
 class DeduplicationTest(TestCase):
 
@@ -164,7 +164,7 @@ class DeduplicationTest(TestCase):
         self.assertEqual(positions, sorted(positions))
 
 
-# ─── Algorithm tests ──────────────────────────────────────────────────────────
+# Algorithm tests
 
 class AlgorithmTest(TestCase):
 
@@ -302,7 +302,7 @@ class PartialFillTest(TestCase):
             f"Smart cost ${smart_cost:.2f} should not exceed naive cost ${naive_cost:.2f}")
 
 
-# ─── Client tests ─────────────────────────────────────────────────────────────
+# Client tests
 
 class GeocodingClientTest(TestCase):
 
@@ -363,7 +363,7 @@ class RoutingClientTest(TestCase):
             get_route(*CHICAGO, *DALLAS)
 
 
-# ─── API view tests ───────────────────────────────────────────────────────────
+# API view tests
 
 class RouteAPIViewTest(TestCase):
 
@@ -487,7 +487,7 @@ class RouteAPIViewTest(TestCase):
         self.assertIn("error", resp.json())
 
 
-# ─── Cache tests ──────────────────────────────────────────────────────────────
+# Cache tests
 
 class CacheTest(TestCase):
 

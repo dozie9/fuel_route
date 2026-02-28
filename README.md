@@ -13,15 +13,15 @@ A Django REST API + interactive map that finds the most cost-effective fuel stop
 
 ## Tech Stack
 
-| Component        | Choice                          |
-|------------------|---------------------------------|
-| Framework        | Django 5 + Django REST Framework|
-| Routing          | OSRM (free, no API key)         |
-| Geocoding        | Photon / OpenStreetMap (free)   |
-| Spatial analysis | Shapely                         |
-| City coordinates | `zipcodes` package (offline)    |
-| Caching          | Django LocMemCache (→ Redis)    |
-| Map frontend     | Leaflet.js + CartoDB dark tiles |
+| Component        | Choice                           |
+|------------------|----------------------------------|
+| Framework        | Django 5 + Django REST Framework |
+| Routing          | OSRM (free, no API key)          |
+| Geocoding        | Photon / OpenStreetMap (free)    |
+| Spatial analysis | Shapely                          |
+| City coordinates | `zipcodes` package (offline)     |
+| Caching          | Django LocMemCache (→ Redis)     |
+| Map frontend     | Leaflet.js                       |
 
 ## Setup
 

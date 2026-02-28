@@ -16,8 +16,12 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path, include
+from django.views.generic import RedirectView
+
 
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('api/', include('routing.urls')),
+    path('map/', include('routing.urls')),
+    path('',       RedirectView.as_view(url='/map/', permanent=False)),  # root → map
 ]
