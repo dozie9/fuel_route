@@ -1,0 +1,5 @@
+Place the fuel prices Excel file here:
+  data/fuelpricesforbeassessment.xlsx
+
+Then run:
+  python manage.py load_fuel_stations --file data/fuelpricesforbeassessment.xlsx
